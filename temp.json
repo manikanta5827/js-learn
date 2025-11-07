@@ -1,0 +1,23 @@
+{
+  "Records": [
+    {
+      "messageId": "f87ef9a4-441c-404e-bdbc-cb26c717117c",
+      "receiptHandle": "AQEBP01FNl/urDoEZfV7CunsfFpe5dicpGsHKho3zAPuC9VhGu4cM8fYOdFVHbSSbFP2pUEYGcbMLYStC39z9rMXGUQihYyza1Vux4duuRWzWhGiJO5DR6SHcxfo/j4gZa7QtWd8y48FhKrup0tKtlOl3ekUvjjcnRG5RSLRvJErcYvGZWNj3OHbJRcaewWSRne0k8BbfGkmxT9uuo2RCSypkPEia6OK6VQOT6eXp6YH4Ie9u6tP2h4BhA0v+008ql3V5QZJGmIp6gqycIQ0M61r4A==",
+      "body": "hii from sqs",
+      "attributes": {
+        "ApproximateReceiveCount": "1",
+        "SentTimestamp": "1762491489618",
+        "SequenceNumber": "18897941895051759616",
+        "MessageGroupId": "13",
+        "SenderId": "379322108250",
+        "MessageDeduplicationId": "21",
+        "ApproximateFirstReceiveTimestamp": "1762491489618"
+      },
+      "messageAttributes": {},
+      "md5OfBody": "5dd0404e848b6d8acd29caf7831b8eeb",
+      "eventSource": "aws:sqs",
+      "eventSourceARN": "arn:aws:sqs:ap-south-1:379322108250:myqueue.fifo",
+      "awsRegion": "ap-south-1"
+    }
+  ]
+}
