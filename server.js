@@ -28,6 +28,8 @@ console.log('user5')
 console.log('user6')
 console.log('some');
 console.log('first')
+console.log('1')
+console.log('2')
 
 app.listen(3200,()=>{
     console.log(`server runnning on port 3200`);
