@@ -20,6 +20,21 @@ app.post('/',(req,res)=>{
     })
 })
 
+console.log('users')
+console.log('users2')
+console.log('users3')
+console.log('user4')
+console.log('user5')
+console.log('user6')
+console.log('some');
+console.log('first')
+console.log('1')
+console.log('2')
+console.log('sfv')
+
+console.log('ssde')
+console.log('sdjfnvj')
+
 app.listen(3200,()=>{
     console.log(`server runnning on port 3200`);
 })
